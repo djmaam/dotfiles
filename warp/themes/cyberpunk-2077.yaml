@@ -1,0 +1,25 @@
+# Cyberpunk 2077 — a juego con la statusline de Claude Code
+name: 'Cyberpunk 2077'
+accent: '#FCEE0A'
+background: '#000000'
+foreground: '#E8E8F0'
+details: 'darker'
+terminal_colors:
+  normal:
+    black:   '#1A1A2E'
+    red:     '#FF003C'
+    green:   '#00FF9F'
+    yellow:  '#FCEE0A'
+    blue:    '#00A8FF'
+    magenta: '#FF2A6D'
+    cyan:    '#00F0FF'
+    white:   '#C8C8D8'
+  bright:
+    black:   '#3B4261'
+    red:     '#FF4D6D'
+    green:   '#5BFFC0'
+    yellow:  '#FFF95B'
+    blue:    '#58C7FF'
+    magenta: '#FF6FA0'
+    cyan:    '#7DF9FF'
+    white:   '#FFFFFF'

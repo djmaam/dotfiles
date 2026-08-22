@@ -1,0 +1,49 @@
+#!/usr/bin/env bash
+# Instala estos dotfiles en el sistema. Hace backup de todo lo que pisa.
+# Uso: ./install.sh
+set -euo pipefail
+D="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+STAMP=$(date +%Y%m%d-%H%M%S)
+
+put() { # put <origen-en-repo> <destino>
+  local src="$D/$1" dst="$2"
+  mkdir -p "$(dirname "$dst")"
+  [ -e "$dst" ] && cp "$dst" "$dst.bak-$STAMP" && echo "  backup: $dst.bak-$STAMP"
+  sed "s|__HOME__|$HOME|g" "$src" > "$dst"
+  echo "  -> $dst"
+}
+
+echo "Claude Code"
+put claude/settings.json "$HOME/.claude/settings.json"
+
+echo "ccstatusline"
+put ccstatusline/settings.json "$HOME/.config/ccstatusline/settings.json"
+for f in "$D"/ccstatusline/themes/*.json; do
+  put "ccstatusline/themes/$(basename "$f")" "$HOME/.config/ccstatusline/themes/$(basename "$f")"
+done
+for f in theme sysline.sh busy.sh thinking.sh; do
+  put "ccstatusline/$f" "$HOME/.config/ccstatusline/$f"
+  chmod +x "$HOME/.config/ccstatusline/$f"
+done
+
+echo "zsh"
+put zsh/zshrc "$HOME/.zshrc"
+put zsh/cyberpunk2077.zsh-theme "$HOME/.oh-my-zsh/custom/themes/cyberpunk2077.zsh-theme"
+
+echo "Warp"
+put warp/themes/cyberpunk-2077.yaml "$HOME/.warp/themes/cyberpunk-2077.yaml"
+
+echo "iTerm2"
+mkdir -p "$HOME/Downloads"
+cp "$D/iterm2/Cyberpunk 2077.itermcolors" "$HOME/Downloads/"
+echo "  -> ~/Downloads/Cyberpunk 2077.itermcolors"
+
+cat <<'EOF'
+
+Falta a mano:
+  1. bun add -g ccstatusline          (la statusline apunta a ~/.bun/bin/ccstatusline)
+  2. Warp:    Settings > Appearance > Themes > Cyberpunk 2077
+  3. iTerm2:  abrir ~/Downloads/"Cyberpunk 2077.itermcolors" y elegirlo en
+              Preferences > Profiles > Colors > Color Presets
+  4. Abrir una ventana nueva de Claude Code (los hooks se cargan al arrancar)
+EOF

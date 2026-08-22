@@ -1,0 +1,245 @@
+{
+  "version": 3,
+  "lines": [
+    [
+      {
+        "id": "brand",
+        "type": "custom-symbol",
+        "customSymbol": "◈",
+        "color": "hex:FF2A6D",
+        "bold": true
+      },
+      {
+        "id": "model",
+        "type": "model",
+        "rawValue": true,
+        "color": "gradient:FF2A6D-B967FF-05D9E8",
+        "bold": true,
+        "merge": "no-padding"
+      },
+      {
+        "id": "eo",
+        "type": "custom-text",
+        "customText": " ⟨",
+        "color": "hex:6272A4",
+        "merge": "no-padding"
+      },
+      {
+        "id": "eff",
+        "type": "thinking-effort",
+        "rawValue": true,
+        "color": "hex:00FF9F",
+        "merge": "no-padding"
+      },
+      {
+        "id": "ec",
+        "type": "custom-text",
+        "customText": "⟩",
+        "color": "hex:6272A4"
+      },
+      {
+        "id": "s1",
+        "type": "separator",
+        "character": "▪",
+        "color": "hex:711C91"
+      },
+      {
+        "id": "bar5h",
+        "type": "session-usage",
+        "rawValue": true,
+        "metadata": {
+          "display": "slider-only"
+        },
+        "color": "gradient:05D9E8-B967FF-FF2A6D-FF003C"
+      },
+      {
+        "id": "pct5h",
+        "type": "session-usage",
+        "rawValue": true,
+        "color": "hex:05D9E8",
+        "bold": true
+      },
+      {
+        "id": "s2",
+        "type": "separator",
+        "character": "▪",
+        "color": "hex:711C91"
+      },
+      {
+        "id": "ctxlen",
+        "type": "context-length",
+        "rawValue": true,
+        "color": "hex:6272A4",
+        "merge": "no-padding"
+      },
+      {
+        "id": "sl",
+        "type": "custom-text",
+        "customText": "/",
+        "color": "hex:6272A4",
+        "merge": "no-padding"
+      },
+      {
+        "id": "ctxwin",
+        "type": "context-window",
+        "rawValue": true,
+        "color": "hex:6272A4"
+      },
+      {
+        "id": "s3",
+        "type": "separator",
+        "character": "▪",
+        "color": "hex:711C91"
+      },
+      {
+        "id": "cost",
+        "type": "session-cost",
+        "rawValue": true,
+        "color": "hex:FCEE0A",
+        "bold": true
+      },
+      {
+        "id": "s4",
+        "type": "separator",
+        "character": "▪",
+        "color": "hex:711C91"
+      },
+      {
+        "id": "clock",
+        "type": "session-clock",
+        "rawValue": true,
+        "color": "hex:B967FF"
+      },
+      {
+        "id": "s5",
+        "type": "separator",
+        "character": "▪",
+        "color": "hex:711C91"
+      },
+      {
+        "id": "l7d",
+        "type": "custom-text",
+        "customText": "7d:",
+        "color": "hex:6272A4",
+        "merge": "no-padding"
+      },
+      {
+        "id": "u7d",
+        "type": "weekly-usage",
+        "rawValue": true,
+        "color": "hex:FF6B00",
+        "merge": "no-padding"
+      },
+      {
+        "id": "ri",
+        "type": "custom-text",
+        "customText": " ⏳",
+        "color": "hex:00FF9F",
+        "merge": "no-padding"
+      },
+      {
+        "id": "rst",
+        "type": "reset-timer",
+        "rawValue": true,
+        "metadata": {
+          "display": "time",
+          "compact": "true",
+          "absolute": "false"
+        },
+        "color": "hex:00FF9F"
+      }
+    ],
+    [
+      {
+        "id": "branch",
+        "type": "git-branch",
+        "color": "gradient:FF2A6D-B967FF",
+        "bold": true,
+        "metadata": {
+          "hideNoGit": "true"
+        }
+      },
+      {
+        "id": "s6",
+        "type": "separator",
+        "character": "▪",
+        "color": "hex:711C91"
+      },
+      {
+        "id": "ins",
+        "type": "git-insertions",
+        "color": "hex:00FF9F",
+        "merge": "no-padding",
+        "metadata": {
+          "hideNoGit": "true"
+        }
+      },
+      {
+        "id": "sl2",
+        "type": "custom-text",
+        "customText": "/",
+        "color": "hex:6272A4",
+        "merge": "no-padding"
+      },
+      {
+        "id": "del",
+        "type": "git-deletions",
+        "color": "hex:FF2A6D",
+        "metadata": {
+          "hideNoGit": "true"
+        }
+      },
+      {
+        "id": "s7",
+        "type": "separator",
+        "character": "▪",
+        "color": "hex:711C91"
+      },
+      {
+        "id": "cwd",
+        "type": "current-working-dir",
+        "rawValue": true,
+        "color": "hex:05D9E8",
+        "metadata": {
+          "segments": "1"
+        }
+      }
+    ],
+    [
+      {
+        "id": "sys",
+        "type": "custom-command",
+        "commandPath": "__HOME__/.config/ccstatusline/sysline.sh",
+        "preserveColors": true,
+        "timeout": 900
+      },
+      {
+        "id": "think",
+        "type": "custom-command",
+        "commandPath": "__HOME__/.config/ccstatusline/thinking.sh",
+        "preserveColors": true,
+        "timeout": 500
+      }
+    ]
+  ],
+  "flexMode": "full-minus-40",
+  "compactThreshold": 60,
+  "colorLevel": 3,
+  "defaultPadding": " ",
+  "inheritSeparatorColors": false,
+  "globalBold": false,
+  "minimalistMode": false,
+  "powerline": {
+    "enabled": false,
+    "separators": [
+      ""
+    ],
+    "separatorInvertBackground": [
+      false
+    ],
+    "startCaps": [],
+    "endCaps": [],
+    "autoAlign": false,
+    "continueThemeAcrossLines": false
+  }
+}

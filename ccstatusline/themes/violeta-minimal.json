@@ -1,0 +1,240 @@
+{
+  "version": 3,
+  "lines": [
+    [
+      {
+        "id": "brand",
+        "type": "custom-symbol",
+        "customSymbol": "◆",
+        "color": "hex:7266EA"
+      },
+      {
+        "id": "model",
+        "type": "model",
+        "rawValue": true,
+        "color": "cyan",
+        "merge": "no-padding"
+      },
+      {
+        "id": "eff_o",
+        "type": "custom-text",
+        "customText": " (",
+        "color": "brightBlack",
+        "merge": "no-padding"
+      },
+      {
+        "id": "eff",
+        "type": "thinking-effort",
+        "rawValue": true,
+        "color": "brightBlue",
+        "merge": "no-padding"
+      },
+      {
+        "id": "eff_c",
+        "type": "custom-text",
+        "customText": ")",
+        "color": "brightBlack"
+      },
+      {
+        "id": "s1",
+        "type": "separator",
+        "character": "│",
+        "color": "brightBlack"
+      },
+      {
+        "id": "bar5h",
+        "type": "session-usage",
+        "rawValue": true,
+        "metadata": {
+          "display": "slider-only"
+        },
+        "color": "gradient:2ECC71-74C359-BABA40-F1C40F-EFA118-EC7E22-E9652C-E74C3C-D34232-C0392B"
+      },
+      {
+        "id": "pct5h",
+        "type": "session-usage",
+        "rawValue": true,
+        "color": "hex:7266EA"
+      },
+      {
+        "id": "s2",
+        "type": "separator",
+        "character": "│",
+        "color": "brightBlack"
+      },
+      {
+        "id": "ctxlen",
+        "type": "context-length",
+        "rawValue": true,
+        "color": "brightBlack",
+        "merge": "no-padding"
+      },
+      {
+        "id": "slash2",
+        "type": "custom-text",
+        "customText": "/",
+        "color": "brightBlack",
+        "merge": "no-padding"
+      },
+      {
+        "id": "ctxwin",
+        "type": "context-window",
+        "rawValue": true,
+        "color": "brightBlack"
+      },
+      {
+        "id": "s3",
+        "type": "separator",
+        "character": "│",
+        "color": "brightBlack"
+      },
+      {
+        "id": "cost",
+        "type": "session-cost",
+        "rawValue": true,
+        "color": "hex:7266EA"
+      },
+      {
+        "id": "s4",
+        "type": "separator",
+        "character": "│",
+        "color": "brightBlack"
+      },
+      {
+        "id": "clock",
+        "type": "session-clock",
+        "rawValue": true,
+        "color": "hex:F1C40F"
+      },
+      {
+        "id": "s5",
+        "type": "separator",
+        "character": "│",
+        "color": "brightBlack"
+      },
+      {
+        "id": "l7d",
+        "type": "custom-text",
+        "customText": "7d:",
+        "color": "brightBlack",
+        "merge": "no-padding"
+      },
+      {
+        "id": "u7d",
+        "type": "weekly-usage",
+        "rawValue": true,
+        "color": "brightBlack",
+        "merge": "no-padding"
+      },
+      {
+        "id": "rst_i",
+        "type": "custom-text",
+        "customText": " ⏳",
+        "color": "brightBlack",
+        "merge": "no-padding"
+      },
+      {
+        "id": "rst",
+        "type": "reset-timer",
+        "rawValue": true,
+        "metadata": {
+          "display": "time",
+          "compact": "true",
+          "absolute": "false"
+        },
+        "color": "brightBlack"
+      }
+    ],
+    [
+      {
+        "id": "branch",
+        "type": "git-branch",
+        "color": "hex:7266EA",
+        "metadata": {
+          "hideNoGit": "true"
+        }
+      },
+      {
+        "id": "s6",
+        "type": "separator",
+        "character": "│",
+        "color": "brightBlack"
+      },
+      {
+        "id": "ins",
+        "type": "git-insertions",
+        "color": "hex:2ECC71",
+        "merge": "no-padding",
+        "metadata": {
+          "hideNoGit": "true"
+        }
+      },
+      {
+        "id": "slash",
+        "type": "custom-text",
+        "customText": "/",
+        "color": "brightBlack",
+        "merge": "no-padding"
+      },
+      {
+        "id": "del",
+        "type": "git-deletions",
+        "color": "hex:C0392B",
+        "metadata": {
+          "hideNoGit": "true"
+        }
+      },
+      {
+        "id": "s7",
+        "type": "separator",
+        "character": "│",
+        "color": "brightBlack"
+      },
+      {
+        "id": "cwd",
+        "type": "current-working-dir",
+        "rawValue": true,
+        "color": "blue",
+        "metadata": {
+          "segments": "1"
+        }
+      }
+    ],
+    [
+      {
+        "id": "sys",
+        "type": "custom-command",
+        "commandPath": "__HOME__/.config/ccstatusline/sysline.sh",
+        "preserveColors": true,
+        "timeout": 900
+      },
+      {
+        "id": "think",
+        "type": "custom-command",
+        "commandPath": "__HOME__/.config/ccstatusline/thinking.sh",
+        "preserveColors": true,
+        "timeout": 500
+      }
+    ]
+  ],
+  "flexMode": "full-minus-40",
+  "compactThreshold": 60,
+  "colorLevel": 3,
+  "defaultPadding": " ",
+  "inheritSeparatorColors": false,
+  "globalBold": false,
+  "minimalistMode": false,
+  "powerline": {
+    "enabled": false,
+    "separators": [
+      ""
+    ],
+    "separatorInvertBackground": [
+      false
+    ],
+    "startCaps": [],
+    "endCaps": [],
+    "autoAlign": false,
+    "continueThemeAcrossLines": false
+  }
+}

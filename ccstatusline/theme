@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+# Conmuta el tema de ccstatusline. Uso: theme <nombre> | theme
+set -euo pipefail
+DIR="$HOME/.config/ccstatusline"; T="$DIR/themes"
+if [ $# -ne 1 ]; then
+  echo "uso: $(basename "$0") <nombre>"; echo "temas:"
+  ls "$T"/*.json 2>/dev/null | xargs -n1 basename | sed 's/\.json$//;s/^/  /'
+  exit 1
+fi
+F="$T/$1.json"
+[ -f "$F" ] || { echo "no existe el tema '$1'"; exit 1; }
+cp "$DIR/settings.json" "$DIR/settings.json.prev"
+cp "$F" "$DIR/settings.json"
+echo "aplicado: $1   (el anterior quedó en settings.json.prev)"

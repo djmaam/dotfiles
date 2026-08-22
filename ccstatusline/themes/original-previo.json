@@ -1,0 +1,108 @@
+{
+  "version": 3,
+  "lines": [
+    [
+      {
+        "id": "1",
+        "type": "model",
+        "color": "brightRed"
+      },
+      {
+        "id": "724be930-f0f2-46b4-ba1b-925cae311b1b",
+        "type": "thinking-effort",
+        "color": "brightBlue"
+      },
+      {
+        "id": "3",
+        "type": "context-bar",
+        "color": "brightCyan",
+        "metadata": {
+          "display": "slider"
+        }
+      },
+      {
+        "id": "5",
+        "type": "git-branch",
+        "color": "brightYellow",
+        "bold": true
+      },
+      {
+        "id": "7",
+        "type": "git-changes",
+        "color": "brightGreen",
+        "bold": true
+      }
+    ],
+    [
+      {
+        "id": "62242b14-e465-44a3-b5b6-3376a474b8a0",
+        "type": "current-working-dir",
+        "metadata": {
+          "abbreviateHome": "true"
+        },
+        "color": "brightWhite"
+      },
+      {
+        "id": "a699cd97-16de-4d19-8a03-216e5d5b803a",
+        "type": "free-memory",
+        "color": "brightWhite"
+      }
+    ],
+    [
+      {
+        "id": "e619e44d-da2f-4fb3-aa07-d57b78bf81bc",
+        "type": "session-usage",
+        "metadata": {
+          "display": "slider"
+        },
+        "color": "brightGreen"
+      },
+      {
+        "id": "b10ee489-aa3a-4dba-9e15-0c15d4803452",
+        "type": "weekly-usage",
+        "metadata": {
+          "display": "slider"
+        },
+        "color": "brightCyan"
+      },
+      {
+        "id": "33770811-772a-4b56-8eac-8c75cfc80b7d",
+        "type": "reset-timer",
+        "metadata": {
+          "display": "time",
+          "compact": "true",
+          "absolute": "false"
+        },
+        "color": ""
+      },
+      {
+        "id": "think",
+        "type": "custom-command",
+        "commandPath": "__HOME__/.config/ccstatusline/thinking.sh",
+        "preserveColors": true,
+        "timeout": 500
+      }
+    ]
+  ],
+  "flexMode": "full-minus-40",
+  "compactThreshold": 60,
+  "colorLevel": 3,
+  "inheritSeparatorColors": false,
+  "globalBold": false,
+  "minimalistMode": false,
+  "powerline": {
+    "enabled": false,
+    "separators": [
+      ""
+    ],
+    "separatorInvertBackground": [
+      false
+    ],
+    "startCaps": [],
+    "endCaps": [],
+    "autoAlign": false,
+    "continueThemeAcrossLines": false,
+    "theme": "dracula"
+  },
+  "defaultPadding": " "
+}
