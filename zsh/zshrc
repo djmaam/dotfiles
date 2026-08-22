@@ -120,13 +120,5 @@ export PATH="$BUN_INSTALL/bin:$PATH"
 export BUN_INSTALL="$HOME/.bun"
 export PATH="$BUN_INSTALL/bin:$PATH"
 
-# Claude code Alias
-alias claude-dev="claude '/caveman ultra'"
+# Codex
 alias codex-dev="codex '/caveman ultra'"
-
-
-# Added by Antigravity CLI installer
-export PATH="__HOME__/.local/bin:$PATH"
-
-# Added by Antigravity IDE
-export PATH="__HOME__/.antigravity-ide/antigravity-ide/bin:$PATH"

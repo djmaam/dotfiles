@@ -5,7 +5,22 @@ set -euo pipefail
 D="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 port() { sed "s|$HOME|__HOME__|g" "$1" > "$2"; }
 
-port "$HOME/.claude/settings.json"              "$D/claude/settings.json"
+# settings.json de Claude Code: se quitan las preferencias personales antes de
+# guardarlas. El repo es publico y estas claves no hacen a la estetica.
+#   theme                     -> puede revelar daltonismo
+#   tui / *NotifEnabled / skipWorkflowUsageWarning -> gustos, no configuracion
+PRIVADAS='theme tui inputNeededNotifEnabled agentPushNotifEnabled skipWorkflowUsageWarning'
+python3 - "$HOME/.claude/settings.json" "$D/claude/settings.json" "$HOME" "$PRIVADAS" <<'PY'
+import json, sys
+src, dst, home, privadas = sys.argv[1:5]
+d = json.load(open(src))
+for k in privadas.split():
+    d.pop(k, None)
+json.dump(d, open(dst, 'w'), indent=2)
+s = open(dst).read().replace(home, '__HOME__')
+open(dst, 'w').write(s)
+PY
+
 port "$HOME/.config/ccstatusline/settings.json" "$D/ccstatusline/settings.json"
 rm -f "$D"/ccstatusline/themes/*.json
 for f in "$HOME"/.config/ccstatusline/themes/*.json; do
@@ -17,4 +32,9 @@ done
 port "$HOME/.zshrc" "$D/zsh/zshrc"
 cp "$HOME/.oh-my-zsh/custom/themes/cyberpunk2077.zsh-theme" "$D/zsh/"
 cp "$HOME/.warp/themes/cyberpunk-2077.yaml"                 "$D/warp/themes/"
+
+# red de seguridad: si alguna clave privada sobrevivio, avisar fuerte
+if grep -qE '"(theme|tui|inputNeededNotifEnabled|agentPushNotifEnabled|skipWorkflowUsageWarning)"' "$D/claude/settings.json"; then
+  echo "AVISO: quedo una clave privada en claude/settings.json — revisar antes de commitear" >&2
+fi
 echo "sincronizado. revisa con: git -C $D diff"
