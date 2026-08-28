@@ -55,5 +55,10 @@ Falta a mano:
   2. Warp:    Settings > Appearance > Themes > Cyberpunk 2077
   3. iTerm2:  abrir ~/Downloads/"Cyberpunk 2077.itermcolors" y elegirlo en
               Preferences > Profiles > Colors > Color Presets
+  3b. Fuente en Warp e iTerm2: "Monaspace Krypton NF" a 13pt.
+      No se puede versionar — vive dentro del plist de prefs de cada app.
+      Warp:   Settings > Appearance > Text > Font  (escribi "Mona" para filtrar)
+      iTerm2: Settings > Profiles > Text > Font
+      Ghostty no hace falta: ya va en ghostty/config.
   4. Abrir una ventana nueva de Claude Code (los hooks se cargan al arrancar)
 EOF
