@@ -30,6 +30,7 @@ for f in theme sysline.sh busy.sh thinking.sh; do
   port "$HOME/.config/ccstatusline/$f" "$D/ccstatusline/$f"
 done
 port "$HOME/.zshrc" "$D/zsh/zshrc"
+port "$HOME/.config/ghostty/config" "$D/ghostty/config"
 cp "$HOME/.oh-my-zsh/custom/themes/cyberpunk2077.zsh-theme" "$D/zsh/"
 cp "$HOME/.warp/themes/cyberpunk-2077.yaml"                 "$D/warp/themes/"
 

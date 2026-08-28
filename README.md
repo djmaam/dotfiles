@@ -34,6 +34,7 @@ git commit -am "..."
 | `zsh/` | `.zshrc` y el tema de oh-my-zsh |
 | `warp/themes/` | tema de Warp (fondo negro puro) |
 | `iterm2/` | preset de colores |
+| `ghostty/` | config de Ghostty: paleta cyberpunk + fuente + padding |
 | `Brewfile` | CLIs que `.zshrc` sourcea (fzf, zoxide, eza, bat, rg + plugins de zsh) |
 
 ### ccstatusline

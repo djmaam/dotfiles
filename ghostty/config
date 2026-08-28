@@ -1,0 +1,40 @@
+# Cyberpunk 2077 — misma paleta que el tema de Warp y el preset de iTerm2.
+
+background = #000000
+foreground = #E8E8F0
+
+cursor-color = #FCEE0A
+cursor-text = #000000
+
+selection-background = #3B4261
+selection-foreground = #FFFFFF
+
+# normal 0-7
+palette = 0=#1A1A2E
+palette = 1=#FF003C
+palette = 2=#00FF9F
+palette = 3=#FCEE0A
+palette = 4=#00A8FF
+palette = 5=#FF2A6D
+palette = 6=#00F0FF
+palette = 7=#C8C8D8
+# bright 8-15
+palette = 8=#3B4261
+palette = 9=#FF4D6D
+palette = 10=#5BFFC0
+palette = 11=#FFF95B
+palette = 12=#58C7FF
+palette = 13=#FF6FA0
+palette = 14=#7DF9FF
+palette = 15=#FFFFFF
+
+# Ghostty trae Nerd Font incluida: los iconos de eza salen sin instalar nada.
+font-family = JetBrainsMono Nerd Font
+font-size = 13
+
+background-opacity = 0.95
+background-blur = 20
+
+window-padding-x = 12
+window-padding-y = 8
+macos-titlebar-style = tabs

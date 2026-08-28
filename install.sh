@@ -40,6 +40,9 @@ put zsh/cyberpunk2077.zsh-theme "$HOME/.oh-my-zsh/custom/themes/cyberpunk2077.zs
 echo "Warp"
 put warp/themes/cyberpunk-2077.yaml "$HOME/.warp/themes/cyberpunk-2077.yaml"
 
+echo "Ghostty"
+put ghostty/config "$HOME/.config/ghostty/config"
+
 echo "iTerm2"
 mkdir -p "$HOME/Downloads"
 cp "$D/iterm2/Cyberpunk 2077.itermcolors" "$HOME/Downloads/"
