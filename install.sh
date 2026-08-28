@@ -43,6 +43,12 @@ put warp/themes/cyberpunk-2077.yaml "$HOME/.warp/themes/cyberpunk-2077.yaml"
 echo "Ghostty"
 put ghostty/config "$HOME/.config/ghostty/config"
 
+echo "Zed"
+put zed/settings.json "$HOME/.config/zed/settings.json"
+
+echo "VS Code"
+put vscode/settings.json "$HOME/Library/Application Support/Code/User/settings.json"
+
 echo "iTerm2"
 mkdir -p "$HOME/Downloads"
 cp "$D/iterm2/Cyberpunk 2077.itermcolors" "$HOME/Downloads/"
@@ -55,6 +61,8 @@ Falta a mano:
   2. Warp:    Settings > Appearance > Themes > Cyberpunk 2077
   3. iTerm2:  abrir ~/Downloads/"Cyberpunk 2077.itermcolors" y elegirlo en
               Preferences > Profiles > Colors > Color Presets
+  3a. VS Code: "geminicodeassist.project" queda como __TU_PROYECTO_GCP__.
+      Poner el ID real, o borrar la clave si no usas Gemini Code Assist.
   3b. Fuente en Warp e iTerm2: "Monaspace Krypton NF" a 13pt.
       No se puede versionar — vive dentro del plist de prefs de cada app.
       Warp:   Settings > Appearance > Text > Font  (escribi "Mona" para filtrar)

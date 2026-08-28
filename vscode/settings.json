@@ -1,0 +1,98 @@
+{
+  "workbench.iconTheme": "material-icon-theme",
+  "material-icon-theme.activeIconPack": "nest",
+  "editor.suggestSelection": "first",
+  "vsintellicode.modify.editor.suggestSelection": "automaticallyOverrodeDefaultValue",
+  "files.autoSave": "afterDelay",
+  "files.exclude": {
+    "**/.classpath": true,
+    "**/.project": true,
+    "**/.settings": true,
+    "**/.factorypath": true
+  },
+  "java.refactor.renameFromFileExplorer": "autoApply",
+  "javascript.updateImportsOnFileMove.enabled": "always",
+  "workbench.colorTheme": "Activate SCARLET protocol (beta)",
+  "editor.fontLigatures": true,
+  "terminal.integrated.fontFamily": "'Monaspace Krypton NF', 'Cascadia Code', 'Droid Sans Mono', monospace",
+  "terminal.integrated.fontLigatures": true,
+  "explorer.confirmDragAndDrop": false,
+  "jest.autoEnable": false,
+  "java.project.importHint": false,
+  "workbench.productIconTheme": "fluent-icons",
+  "[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "editor.fontFamily": "'Monaspace Krypton NF', 'Cascadia Code', 'Droid Sans Mono', monospace",
+  "bracket-pair-colorizer-2.depreciation-notice": false,
+  "yaml.schemas": {
+    "file://__HOME__/.vscode/extensions/atlassian.atlascode-2.10.9/resources/schemas/pipelines-schema.json": "bitbucket-pipelines.yml"
+  },
+  "terminal.external.osxExec": "iTerm.app",
+  "terminal.integrated.defaultProfile.osx": "zsh",
+  "editor.formatOnPaste": true,
+  "editor.formatOnSave": true,
+  "[dart]": {
+    "editor.formatOnSave": true,
+    "editor.formatOnType": true,
+    "editor.rulers": [
+      80
+    ],
+    "editor.selectionHighlight": false,
+    "editor.suggest.snippetsPreventQuickSuggestions": false,
+    "editor.suggestSelection": "first",
+    "editor.tabCompletion": "onlySnippets",
+    "editor.wordBasedSuggestions": "off"
+  },
+  "redhat.telemetry.enabled": true,
+  "json.maxItemsComputed": 10000,
+  "[python]": {
+    "editor.formatOnType": true
+  },
+  "editor.cursorBlinking": "expand",
+  "editor.linkedEditing": true,
+  "editor.bracketPairColorization.independentColorPoolPerBracketType": true,
+  "editor.autoClosingBrackets": "always",
+  "breadcrumbs.enabled": false,
+  "editor.stickyScroll.enabled": true,
+  "editor.cursorSmoothCaretAnimation": "on",
+  "typescript.updateImportsOnFileMove.enabled": "always",
+  "git.autofetch": true,
+  "explorer.fileNesting.enabled": true,
+  "application.shellEnvironmentResolutionTimeout": 20,
+  "symbols.hidesExplorerArrows": false,
+  "git.confirmSync": false,
+  "git.ignoreRebaseWarning": true,
+  "diffEditor.ignoreTrimWhitespace": false,
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "prettier.singleQuote": true,
+  "notebook.stickyScroll.enabled": true,
+  "editor.stickyTabStops": true,
+  "terminal.integrated.stickyScroll.enabled": true,
+  "github.copilot.editor.enableAutoCompletions": true,
+  "githubPullRequests.pullBranch": "never",
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "git.replaceTagsWhenPull": true,
+  "github.copilot.nextEditSuggestions.enabled": true,
+  "docker.extension.enableComposeLanguageServer": false,
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[scss]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "geminicodeassist.project": "__TU_PROYECTO_GCP__",
+  "geminicodeassist.inlineSuggestions.enableAuto": true,
+  "github.copilot.selectedCompletionModel": "",
+  "chat.tools.terminal.autoApprove": {
+    "npm run test:run": true
+  },
+  "terminal.integrated.suggest.enabled": true,
+  "chat.disableAIFeatures": true,
+  "http.systemCertificatesNode": true,
+  "claudeCode.preferredLocation": "panel"
+}

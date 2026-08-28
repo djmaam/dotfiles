@@ -35,6 +35,8 @@ git commit -am "..."
 | `warp/themes/` | tema de Warp (fondo negro puro) |
 | `iterm2/` | preset de colores |
 | `ghostty/` | config de Ghostty: paleta cyberpunk + fuente + padding |
+| `zed/` | `settings.json` de Zed |
+| `vscode/` | `settings.json` de VS Code, sin el ID de proyecto GCP |
 | `Brewfile` | CLIs que `.zshrc` sourcea (fzf, zoxide, eza, bat, rg + plugins de zsh) |
 
 ### ccstatusline

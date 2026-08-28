@@ -1,0 +1,64 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "markdown_preview_code_font_family": "Monaspace Krypton NF",
+  "markdown_preview_font_family": "Monaspace Krypton NF",
+  "ui_font_family": "Monaspace Krypton NF",
+  "icon_theme": {
+    "mode": "system",
+    "light": "Zed (Default)",
+    "dark": "Zed (Default)"
+  },
+  "session": {
+    "trust_all_worktrees": false
+  },
+  "terminal": {
+    "font_family": "Monaspace Krypton NF",
+    "font_fallbacks": [
+      "Cascadia Code",
+      "Droid Sans Mono",
+      "monospace"
+    ]
+  },
+  "sticky_scroll": {
+    "enabled": true
+  },
+  "cursor_blink": true,
+  "autosave": {
+    "after_delay": {
+      "milliseconds": 1000
+    }
+  },
+  "buffer_font_fallbacks": [
+    "Cascadia Code",
+    "Droid Sans Mono",
+    "monospace",
+    "monospace",
+    "Droid Sans Fallback"
+  ],
+  "buffer_font_family": "Monaspace Krypton NF",
+  "auto_indent_on_paste": true,
+  "linked_edits": true,
+  "agent_servers": {
+    "codex-acp": {
+      "type": "registry"
+    },
+    "claude-acp": {
+      "type": "registry"
+    }
+  },
+  "base_keymap": "VSCode",
+  "ui_font_size": 16,
+  "buffer_font_size": 15,
+  "theme": {
+    "mode": "dark",
+    "light": "One Dark",
+    "dark": "Cyberpunk Scarlet Protocol (Blur) [Light]",
+  },
+}

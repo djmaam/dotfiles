@@ -31,11 +31,25 @@ for f in theme sysline.sh busy.sh thinking.sh; do
 done
 port "$HOME/.zshrc" "$D/zsh/zshrc"
 port "$HOME/.config/ghostty/config" "$D/ghostty/config"
+port "$HOME/.config/zed/settings.json" "$D/zed/settings.json"
+
+# VS Code: se quita el ID del proyecto de Google Cloud antes de guardarlo.
+# No es una credencial, pero identifica la cuenta y el repo es publico.
+port "$HOME/Library/Application Support/Code/User/settings.json" "$D/vscode/settings.json"
+python3 - "$D/vscode/settings.json" <<'PYEOF'
+import re, sys, pathlib
+p = pathlib.Path(sys.argv[1])
+p.write_text(re.sub(r'("geminicodeassist\.project"\s*:\s*)"[^"]*"',
+                    r'\1"__TU_PROYECTO_GCP__"', p.read_text()))
+PYEOF
 cp "$HOME/.oh-my-zsh/custom/themes/cyberpunk2077.zsh-theme" "$D/zsh/"
 cp "$HOME/.warp/themes/cyberpunk-2077.yaml"                 "$D/warp/themes/"
 
 # red de seguridad: si alguna clave privada sobrevivio, avisar fuerte
 if grep -qE '"(theme|tui|inputNeededNotifEnabled|agentPushNotifEnabled|skipWorkflowUsageWarning)"' "$D/claude/settings.json"; then
   echo "AVISO: quedo una clave privada en claude/settings.json — revisar antes de commitear" >&2
+fi
+if grep -qE 'gen-lang-client-[0-9]+' "$D/vscode/settings.json"; then
+  echo "AVISO: quedo el ID de proyecto GCP en vscode/settings.json — revisar antes de commitear" >&2
 fi
 echo "sincronizado. revisa con: git -C $D diff"
