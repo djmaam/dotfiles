@@ -115,3 +115,17 @@ export BUN_INSTALL="$HOME/.bun"
 export PATH="$BUN_INSTALL/bin:$PATH"
 
 . "$HOME/.local/bin/env"
+
+# Unity CLI
+. "__HOME__/.unity/env"
+
+# CLIs modernas — instaladas con brew
+# zsh-syntax-highlighting debe ir DESPUES de autosuggestions o rompe el resaltado.
+source /opt/homebrew/share/zsh-autosuggestions/zsh-autosuggestions.zsh
+source /opt/homebrew/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
+source <(fzf --zsh)
+eval "$(zoxide init zsh)"
+
+alias ls='eza --icons --git'
+alias ll='eza -la --icons --git'
+alias cat='bat'

@@ -26,6 +26,13 @@ for f in theme sysline.sh busy.sh thinking.sh; do
   chmod +x "$HOME/.config/ccstatusline/$f"
 done
 
+echo "Homebrew (lo que .zshrc necesita para cargar)"
+if command -v brew >/dev/null; then
+  brew bundle --file="$D/Brewfile"
+else
+  echo "  AVISO: no hay brew — .zshrc va a fallar al sourcear los plugins" >&2
+fi
+
 echo "zsh"
 put zsh/zshrc "$HOME/.zshrc"
 put zsh/cyberpunk2077.zsh-theme "$HOME/.oh-my-zsh/custom/themes/cyberpunk2077.zsh-theme"
