@@ -28,8 +28,12 @@ palette = 13=#FF6FA0
 palette = 14=#7DF9FF
 palette = 15=#FFFFFF
 
-# Ghostty trae Nerd Font incluida: los iconos de eza salen sin instalar nada.
-font-family = JetBrainsMono Nerd Font
+# Para cambiar de fuente: descomenta una sola y Cmd+Shift+, recarga en caliente.
+font-family = Monaspace Krypton NF
+# font-family = IosevkaTerm Nerd Font Mono
+# font-family = DepartureMono Nerd Font Mono
+# Las dos comentadas no estan en el Brewfile:
+#   brew install --cask font-iosevka-term-nerd-font font-departure-mono-nerd-font
 font-size = 13
 
 background-opacity = 0.95

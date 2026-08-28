@@ -7,3 +7,6 @@ brew "zoxide"
 brew "eza"
 brew "bat"
 brew "ripgrep"
+
+# Fuente activa de Ghostty. Sin esto, font-family cae al default en silencio.
+cask "font-monaspace-nf"
