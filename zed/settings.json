@@ -24,7 +24,19 @@
       "Cascadia Code",
       "Droid Sans Mono",
       "monospace"
-    ]
+    ],
+    "font_features": {
+      "ss01": true,
+      "ss02": true,
+      "ss03": true,
+      "ss04": true,
+      "ss05": true,
+      "ss06": true,
+      "ss07": true,
+      "ss08": true,
+      "ss09": true,
+      "ss10": true
+    }
   },
   "sticky_scroll": {
     "enabled": true
@@ -43,6 +55,18 @@
     "Droid Sans Fallback"
   ],
   "buffer_font_family": "Monaspace Krypton NF",
+  "buffer_font_features": {
+    "ss01": true,
+    "ss02": true,
+    "ss03": true,
+    "ss04": true,
+    "ss05": true,
+    "ss06": true,
+    "ss07": true,
+    "ss08": true,
+    "ss09": true,
+    "ss10": true
+  },
   "auto_indent_on_paste": true,
   "linked_edits": true,
   "agent_servers": {
