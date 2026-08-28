@@ -30,6 +30,7 @@ palette = 15=#FFFFFF
 
 # Para cambiar de fuente: descomenta una sola y Cmd+Shift+, recarga en caliente.
 font-family = Monaspace Krypton NF
+# font-family = Monaspace Neon NF
 # font-family = IosevkaTerm Nerd Font Mono
 # font-family = DepartureMono Nerd Font Mono
 # Las dos comentadas no estan en el Brewfile:
