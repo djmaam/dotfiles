@@ -18,3 +18,7 @@ brew "codeburn"
 # Agente de Google en terminal, binario `agy`. Reemplaza a gemini-cli, que dejo de
 # atender cuentas consumer el 18-jun-2026 y tiene el formula de brew deprecado.
 cask "antigravity-cli"
+
+# Agente de OpenAI en terminal, binario `codex`. Build Rust nativo, sin node.
+# El cask no tiene auto_updates: se actualiza con `brew upgrade`.
+cask "codex"
