@@ -10,3 +10,11 @@ brew "ripgrep"
 
 # Fuente activa de Ghostty. Sin esto, font-family cae al default en silencio.
 cask "font-monaspace-nf"
+
+# Observabilidad de gasto en tokens de AI. TUI + app de menubar (codeburn menubar).
+# El Capacity Dock necesita >= 0.9.24 (usa el subcomando `codeburn quota`).
+brew "codeburn"
+
+# Agente de Google en terminal, binario `agy`. Reemplaza a gemini-cli, que dejo de
+# atender cuentas consumer el 18-jun-2026 y tiene el formula de brew deprecado.
+cask "antigravity-cli"
