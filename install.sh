@@ -83,8 +83,8 @@ Falta a mano:
       Warp:   Settings > Appearance > Text > Font  (escribi "Mona" para filtrar)
       iTerm2: Settings > Profiles > Text > Font
       Ghostty no hace falta: ya va en ghostty/config.
-  3c. Herdr app: curl -fsSL https://releases.herdr.dev/app/install.sh | sh
-      abrirla una vez, correr ./install.sh de nuevo, y elegir
+  3c. Herdr app: la instala brew bundle (cask herdr-app). Abrirla una vez,
+      correr ./install.sh de nuevo, y elegir
       Settings > Look > Layout > cyberpunk
   4. Abrir una ventana nueva de Claude Code (los hooks se cargan al arrancar)
 EOF
