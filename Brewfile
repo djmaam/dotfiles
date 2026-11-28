@@ -22,3 +22,6 @@ cask "antigravity-cli"
 # Agente de OpenAI en terminal, binario `codex`. Build Rust nativo, sin node.
 # El cask no tiene auto_updates: se actualiza con `brew upgrade`.
 cask "codex"
+
+# Multiplexer de agentes AI en terminal, binario `herdr`.
+brew "herdr"
