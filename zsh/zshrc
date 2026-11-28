@@ -129,3 +129,6 @@ eval "$(zoxide init zsh)"
 alias ls='eza --icons --git'
 alias ll='eza -la --icons --git'
 alias cat='bat'
+
+# Entire CLI shell completion
+command -v entire >/dev/null && { autoload -Uz compinit && compinit && source <(entire completion zsh); }

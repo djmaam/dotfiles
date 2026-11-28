@@ -9,7 +9,8 @@ port() { sed "s|$HOME|__HOME__|g" "$1" > "$2"; }
 # guardarlas. El repo es publico y estas claves no hacen a la estetica.
 #   theme                     -> puede revelar daltonismo
 #   tui / *NotifEnabled / skipWorkflowUsageWarning -> gustos, no configuracion
-PRIVADAS='theme tui inputNeededNotifEnabled agentPushNotifEnabled skipWorkflowUsageWarning'
+#   autoMode                  -> nombra repos privados, dominios de prod y secrets
+PRIVADAS='theme tui inputNeededNotifEnabled agentPushNotifEnabled skipWorkflowUsageWarning autoMode'
 python3 - "$HOME/.claude/settings.json" "$D/claude/settings.json" "$HOME" "$PRIVADAS" <<'PY'
 import json, sys
 src, dst, home, privadas = sys.argv[1:5]
@@ -54,7 +55,7 @@ rsync -a --delete --exclude '*.orig' --exclude '*.d.ts' --exclude jsconfig.json 
   "$H/mods/cyberpunk/" "$D/herdr-app/mods/cyberpunk/"
 
 # red de seguridad: si alguna clave privada sobrevivio, avisar fuerte
-if grep -qE '"(theme|tui|inputNeededNotifEnabled|agentPushNotifEnabled|skipWorkflowUsageWarning)"' "$D/claude/settings.json"; then
+if grep -qE '"(theme|tui|inputNeededNotifEnabled|agentPushNotifEnabled|skipWorkflowUsageWarning|autoMode)"' "$D/claude/settings.json"; then
   echo "AVISO: quedo una clave privada en claude/settings.json — revisar antes de commitear" >&2
 fi
 if grep -qE 'gen-lang-client-[0-9]+' "$D/vscode/settings.json"; then
