@@ -25,3 +25,7 @@ cask "codex"
 
 # Multiplexer de agentes AI en terminal, binario `herdr`.
 brew "herdr"
+
+# App de escritorio de Herdr (terminales + agentes). Se actualiza sola (auto_updates).
+# Usa el layout cyberpunk de herdr-app/. Se instala en /Applications.
+cask "herdr-app"
