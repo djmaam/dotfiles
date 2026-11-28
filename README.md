@@ -34,6 +34,8 @@ git commit -am "..."
 | `zsh/` | `.zshrc` y el tema de oh-my-zsh |
 | `warp/themes/` | tema de Warp (fondo negro puro) |
 | `iterm2/` | preset de colores |
+| `herdr/` | `config.toml` del TUI de herdr: paleta cyberpunk sobre catppuccin |
+| `herdr-app/` | layout cyberpunk de Herdr app ([mandoo180/herdr-cyberpunk](https://github.com/mandoo180/herdr-cyberpunk), Apache-2.0) con la paleta de Warp; cambios en `CHANGES.md` |
 | `ghostty/` | config de Ghostty: paleta cyberpunk + fuente + padding |
 | `zed/` | `settings.json` de Zed |
 | `vscode/` | `settings.json` de VS Code, sin el ID de proyecto GCP |

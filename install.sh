@@ -40,6 +40,21 @@ put zsh/cyberpunk2077.zsh-theme "$HOME/.oh-my-zsh/custom/themes/cyberpunk2077.zs
 echo "Warp"
 put warp/themes/cyberpunk-2077.yaml "$HOME/.warp/themes/cyberpunk-2077.yaml"
 
+echo "herdr"
+put herdr/config.toml "$HOME/.config/herdr/config.toml"
+
+echo "Herdr app (layout cyberpunk)"
+H="$HOME/.config/herdr-app"
+if [ -f "$H/AGENTS.md" ]; then
+  put herdr-app/themes/cyberpunk.json "$H/themes/cyberpunk.json"
+  put herdr-app/layouts/cyberpunk.json "$H/layouts/cyberpunk.json"
+  mkdir -p "$H/layouts" && cp "$D/herdr-app/layouts/cyberpunk.svg" "$H/layouts/"
+  mkdir -p "$H/mods/cyberpunk" && cp -R "$D/herdr-app/mods/cyberpunk/." "$H/mods/cyberpunk/"
+  echo "  -> $H/mods/cyberpunk/"
+else
+  echo "  AVISO: Herdr app no esta instalada o nunca se abrio — salteado" >&2
+fi
+
 echo "Ghostty"
 put ghostty/config "$HOME/.config/ghostty/config"
 
@@ -68,5 +83,8 @@ Falta a mano:
       Warp:   Settings > Appearance > Text > Font  (escribi "Mona" para filtrar)
       iTerm2: Settings > Profiles > Text > Font
       Ghostty no hace falta: ya va en ghostty/config.
+  3c. Herdr app: curl -fsSL https://releases.herdr.dev/app/install.sh | sh
+      abrirla una vez, correr ./install.sh de nuevo, y elegir
+      Settings > Look > Layout > cyberpunk
   4. Abrir una ventana nueva de Claude Code (los hooks se cargan al arrancar)
 EOF

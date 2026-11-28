@@ -45,6 +45,14 @@ PYEOF
 cp "$HOME/.oh-my-zsh/custom/themes/cyberpunk2077.zsh-theme" "$D/zsh/"
 cp "$HOME/.warp/themes/cyberpunk-2077.yaml"                 "$D/warp/themes/"
 
+# herdr (TUI) y Herdr app: tema/layout/mod cyberpunk. Los .d.ts y jsconfig los genera la app.
+port "$HOME/.config/herdr/config.toml" "$D/herdr/config.toml"
+H="$HOME/.config/herdr-app"
+cp "$H/themes/cyberpunk.json" "$D/herdr-app/themes/"
+cp "$H/layouts/cyberpunk.json" "$H/layouts/cyberpunk.svg" "$D/herdr-app/layouts/"
+rsync -a --delete --exclude '*.orig' --exclude '*.d.ts' --exclude jsconfig.json \
+  "$H/mods/cyberpunk/" "$D/herdr-app/mods/cyberpunk/"
+
 # red de seguridad: si alguna clave privada sobrevivio, avisar fuerte
 if grep -qE '"(theme|tui|inputNeededNotifEnabled|agentPushNotifEnabled|skipWorkflowUsageWarning)"' "$D/claude/settings.json"; then
   echo "AVISO: quedo una clave privada en claude/settings.json — revisar antes de commitear" >&2

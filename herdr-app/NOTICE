@@ -1,0 +1,22 @@
+Herdr Cyberpunk layout
+Copyright 2026 mandoo180
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This work includes material adapted from Herdr (https://herdr.dev),
+licensed under the Apache License, Version 2.0:
+
+- mods/cyberpunk/agents.js  modified from Herdr's shipped `agents` mod
+- mods/cyberpunk/tabs.js    modified from Herdr's shipped `tabs` mod
+- mods/cyberpunk/pane.js    modified from Herdr's shipped `pane` mod
+- mods/cyberpunk/status.js  modified from Herdr's shipped `workspace-status` mod
+- mods/cyberpunk/brand.js   modified from Herdr's shipped `workspace-chrome` mod
+- mods/cyberpunk/footer.js  modified from Herdr's shipped `workspace-chrome` mod
+- mods/cyberpunk/toast.js   modified from Herdr's shipped `toast` mod
+- mods/cyberpunk/icons/spinner.svg and win-*.svg  Herdr's own icons
+
+Each modified file says so in its first lines.
+
+The other icons in mods/cyberpunk/icons/ are Lucide icons (https://lucide.dev)
+as shipped with Herdr, under the ISC License; see
+mods/cyberpunk/icons/LICENSE-Lucide.txt.

@@ -1,0 +1,23 @@
+# Cyberpunk palette sobre base catppuccin (no hay tema cyberpunk built-in).
+[theme]
+name = "catppuccin"
+
+[theme.custom]
+panel_bg = "#0a0b14"
+sidebar_bg = "#0d0e1a"
+active_row_bg = "#1f0f2e"
+selection_bg = "#3a1150"
+surface0 = "#141526"
+surface1 = "#1d1f36"
+overlay0 = "#2e3150"
+overlay1 = "#4a4f78"
+text = "#d8e3f2"
+subtext0 = "#8a93b8"
+accent = "#fcee0a"
+yellow = "#fcee0a"
+mauve = "#ff2a6d"
+red = "#ff2a6d"
+teal = "#05d9e8"
+blue = "#05d9e8"
+green = "#39ff14"
+peach = "#ff9e00"
